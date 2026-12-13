@@ -89,3 +89,6 @@ Documented Chrome runtime messaging workflow.
 
 ## Hint History
 Documented persistent per-problem hint history.
+
+## Local Storage
+Documented chrome storage local implementation.

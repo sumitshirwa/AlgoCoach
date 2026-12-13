@@ -66,3 +66,6 @@ algocoach/
 ## License
 
 Personal project, built for learning and practice. Not affiliated with LeetCode or Google.
+
+## Extension Architecture
+Documented Manifest V3 extension architecture.

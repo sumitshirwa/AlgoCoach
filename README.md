@@ -69,3 +69,6 @@ Personal project, built for learning and practice. Not affiliated with LeetCode 
 
 ## Extension Architecture
 Documented Manifest V3 extension architecture.
+
+## Manifest V3
+Documented Chrome extension manifest configuration.

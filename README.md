@@ -95,3 +95,6 @@ Documented chrome storage local implementation.
 
 ## Hint Rendering
 Documented Markdown formatted AI hint rendering.
+
+## Read Aloud Support
+Documented Web Speech API integration.

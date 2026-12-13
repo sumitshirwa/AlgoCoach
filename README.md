@@ -83,3 +83,6 @@ Documented AI-powered contextual hint generation.
 
 ## Content Script Architecture
 Documented isolated-world and MAIN-world communication.
+
+## Runtime Messaging
+Documented Chrome runtime messaging workflow.

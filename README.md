@@ -72,3 +72,5 @@ Documented Manifest V3 extension architecture.
 
 ## Manifest V3
 Documented Chrome extension manifest configuration.
+## Problem Extraction
+Documented LeetCode problem statement extraction.

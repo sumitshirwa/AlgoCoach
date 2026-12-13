@@ -104,3 +104,6 @@ Documented background service worker functionality.
 
 ## Spaced Repetition
 Documented problem revision reminder workflow.
+
+## Desktop Notifications
+Documented Chrome desktop notification functionality.

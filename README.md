@@ -80,3 +80,6 @@ Documented live code extraction from Monaco editor.
 
 ## Gemini API Integration
 Documented AI-powered contextual hint generation.
+
+## Content Script Architecture
+Documented isolated-world and MAIN-world communication.

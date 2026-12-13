@@ -77,3 +77,6 @@ Documented LeetCode problem statement extraction.
 
 ## Monaco Editor Integration
 Documented live code extraction from Monaco editor.
+
+## Gemini API Integration
+Documented AI-powered contextual hint generation.

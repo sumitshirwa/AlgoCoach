@@ -101,3 +101,6 @@ Documented Web Speech API integration.
 
 ## Background Service Worker
 Documented background service worker functionality.
+
+## Spaced Repetition
+Documented problem revision reminder workflow.

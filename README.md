@@ -92,3 +92,6 @@ Documented persistent per-problem hint history.
 
 ## Local Storage
 Documented chrome storage local implementation.
+
+## Hint Rendering
+Documented Markdown formatted AI hint rendering.

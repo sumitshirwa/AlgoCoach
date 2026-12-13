@@ -86,3 +86,6 @@ Documented isolated-world and MAIN-world communication.
 
 ## Runtime Messaging
 Documented Chrome runtime messaging workflow.
+
+## Hint History
+Documented persistent per-problem hint history.

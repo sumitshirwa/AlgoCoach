@@ -107,3 +107,6 @@ Documented problem revision reminder workflow.
 
 ## Desktop Notifications
 Documented Chrome desktop notification functionality.
+
+## Project Documentation
+Added project setup and usage documentation.

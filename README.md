@@ -74,3 +74,6 @@ Documented Manifest V3 extension architecture.
 Documented Chrome extension manifest configuration.
 ## Problem Extraction
 Documented LeetCode problem statement extraction.
+
+## Monaco Editor Integration
+Documented live code extraction from Monaco editor.
